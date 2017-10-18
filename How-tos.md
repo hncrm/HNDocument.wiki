@@ -1,1 +1,1 @@
-# Howto Place holder
+* [Setup Sharepoint Configuration](https://github.com/hncrm/HNDocument/wiki/Howto---Setup-Sharepoint-Configuration)
