@@ -1,9 +1,10 @@
 # Managing Sharepoint Configuration
 
 In this article you'll find out about
-+ [https://github.com/hncrm/HNDocument/wiki/How-to--Setup-Sharepoint-Configuration#sharepoint-configuration](#Sharepoint Configuration) 
-+ Activate workflow to populate Entity Metadata definitions
-+ Activate services for enabling background synchronisation
+
+- [Managing Sharepoint Configuration](#sharepoint-configuration)
+- [Activate workflow to populate Entity Metadata definitions](#activate-entity-workflow)
+- [Activate services for enabling background synchronisation](#activate-background-services)
 
 
 ## Sharepoint Configuration
