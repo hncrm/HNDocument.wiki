@@ -10,11 +10,14 @@ In this article you'll find out about
 ## Managing Sharepoint Configuration
 Sharepoint Configuration is the primary configuration entry point for the Document Management solution system.  It allows the system administrator to globally configure Sharepoint connectivity settings to the associated Sharepoint Online used by the Organisation.  Each Dynamics 365 Organisation can only have a single Sharepoint Configuration configured.  
 
-To create a new Sharepoint Configuration record:
+###To create a new Sharepoint Configuration record:
 1.  Open Sharepoint Configuration page from the default Sitemap -> Setting --> Documents Management -> Sharepoint Config
-2.  Select New to create a new configuration record
-3.  Enter the appropriate values in the editable properties 
-4.  Click on Save to create the record.
+1.  Select New to create a new configuration record
+1.  Enter the appropriate values in the editable properties 
+1.  Click on Save to create the record.
+
+###Prerequisites
+
 
 The following table describes the properties associated with the Sharepoint Configuration page.    
 
@@ -23,7 +26,7 @@ The following table describes the properties associated with the Sharepoint Conf
 |Name                    |        |Name of the Sharepoint Configuration item |
 |Sharepoint Username     |        |The username of service or higher privileged account to access Sharepoint Online                         |
 |Sharepoint Password     |        |The password associated with the provided Sharepoint Username.  <br/><br/>**NOTE:**  Once the password has been provided the field will be emptied.|
-|Password Recorded       |         |Indicates whether the Sharepoint Password has been provided.|
+|Password Recorded       |         |Indicates whether the Sharepoint Password has been provided and validated against the configured Sharepoint Online environment.|
 |Activate Background Job |No        |Indicates whether Services has been activated to enable background synchronisation. <br/><br/>**NOTE:**  Once this is activated it can not be deactivated.  Background services such as synchronisation of Entity metadata, notes and email attachment require this field to be activated.|
 |Verbose Logging         |No        |Indicates whether detailed logging from background services are enabled.  This functionality requires that Plug-In Trace Logs be enabled for the Organisation.|
 |Entities Populated      |No         |Indicates whether Entities metadata definitions have been populated.  The value of this property is defaulted to No, however upon creation of the record and all entity metadata definitions are fully populate, the property will automatically change to Yes.  Entities Metadata definitions can also be updated through the manual activation of [Entity Metadata Population workflow](#activate-entity-population-workflow).  <br/><br/>**NOTE:**   Entities metadata are required to configure metadata synchronisation settings. |  
