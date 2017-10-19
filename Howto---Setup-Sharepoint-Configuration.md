@@ -7,10 +7,21 @@ In this article you'll find out about
 
 
 ## Sharepoint Configuration
-The Sharepoint Configuration view is the primary configuration entry point for the Document Management solution system.  It allows the system administrator to globally configure Sharepoint connectivity settings to the associated Sharepoint Online used by the Organisation.  
+Sharepoint Configuration is the primary configuration entry point for the Document Management solution system.  It allows the system administrator to globally configure Sharepoint connectivity settings to the associated Sharepoint Online used by the Organisation.  Each Dynamics 365 Organisation can only have a single Sharepoint Configuration configured.        
 
-|Property Name|Description   |   |
-|:-----------:|:------------:|:-:|
-|             |              |   |
+The following table describes the properties associated with the Sharepoint Configuration page.    
+
+|Property Name           |Editable   |Description              |
+|:----------------------:|:---------:|:-----------------------:|
+|Name                    |Yes        |                         |
+|Sharepoint Username     |Yes        |                         |
+|Sharepoint Password     |Yes        |                         |
+|Password Recorded       |No         |                         |
+|Activate Background Job |           |           |                         |
+|           |           |                         |
+|           |           |                         |
+
+
+
 
 *NOTE:*  
