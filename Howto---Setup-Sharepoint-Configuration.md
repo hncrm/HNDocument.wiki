@@ -11,17 +11,18 @@ Sharepoint Configuration is the primary configuration entry point for the Docume
 
 The following table describes the properties associated with the Sharepoint Configuration page.    
 
-|Property Name           |Editable   |Description              |
-|:----------------------:|:---------:|:-----------------------:|
-|Name                    |Yes        |                         |
-|Sharepoint Username     |Yes        |                         |
-|Sharepoint Password     |Yes        |                         |
-|Password Recorded       |No         |                         |
-|Activate Background Job |           |           |                         |
-|           |           |                         |
-|           |           |                         |
+|Property Name           |Editable   |Description                               |
+|------------------------|:---------:|------------------------------------------|
+|Name                    |Yes        |Name of the Sharepoint Configuration item |
+|Sharepoint Username     |Yes        |The username of service or higher privileged account to access Sharepoint Online                         |
+|Sharepoint Password     |Yes        |The password associated with the provided Sharepoint Username.  *NOTE:*  Once the password has been provided the field will be emptied.|
+|Password Recorded       |No         |Indicates whether the Sharepoint Password has been provided.|
+|Activate Background Job |Yes        |Indicates whether Services has been activated to enable background synchronisation. *NOTE:*  Once this is activated it can not be deactivated.  Background services such as synchronisation of Entity metadata, notes and email attachment require this field to be activated.|
+|Verbose Logging         |Yes        |Indicates whether detailed logging from background services are enabled.  This functionality requires that Plug-In Trace Logs be enabled for the Organisation.|
+
 
 
 
 
 *NOTE:*  
++  The Sharepoint account will need access rights to create, edit and modify Sharepoint Document library and list items
