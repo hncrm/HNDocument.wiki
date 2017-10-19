@@ -27,4 +27,21 @@ The following table describes the properties associated with the Sharepoint Conf
 +  The Sharepoint account will need access rights to create, edit and modify Sharepoint Document library and list items
 
 ## Activate Entity Population Workflow
+Entity metadata is a critical component in the configuration of synchronisation of entity metadata information with Sharepoint.  Entity metadata are generally populated upon the creation of the Sharepoint Configuration item.  However it is possible to refresh entity metadata in cases where new entities are being created or modified.
 
+To activate Entity metadata population manually:
+1.  Open the Sharepoint Configuration item
+2.  Click on the Run Workflow icon in the Ribbon
+3.  Select the process named "HN - Populate Entity Metadata" workflow
+4.  Click on Add then OK to confirm the execution of the selected workflow.
+
+The workflow will initiate a background process.  Entities metadata and associated attributes will be populated after a couple of minutes depending on the load of your Dynamics 365 system.
+
+## Activate services for enabling background synchronisation
+The Document Management solution provides the ability perform synchronisation of metadata information, notes and email attachments for existing entity records.    
+
+To activate services for background jobs
+1.  Open the Sharepoint configuration item
+2.  Set the Activate Background Job property to "Yes" and update the record.
+
+**NOTE:**  Once the activate is set, it can not be deactivated. 
