@@ -12,22 +12,22 @@ Sharepoint Configuration is the primary configuration entry point for the Docume
 
 The following table describes the properties associated with the Sharepoint Configuration page.    
 
-|Property Name           |Editable   |Description                               |
+|Property Name           |Default Value|Description                               |
 |------------------------|:---------:|------------------------------------------|
-|Name                    |Yes        |Name of the Sharepoint Configuration item |
-|Sharepoint Username     |Yes        |The username of service or higher privileged account to access Sharepoint Online                         |
-|Sharepoint Password     |Yes        |The password associated with the provided Sharepoint Username.  <br/><br/>**NOTE:**  Once the password has been provided the field will be emptied.|
-|Password Recorded       |No         |Indicates whether the Sharepoint Password has been provided.|
-|Activate Background Job |Yes        |Indicates whether Services has been activated to enable background synchronisation. <br/><br/>**NOTE:**  Once this is activated it can not be deactivated.  Background services such as synchronisation of Entity metadata, notes and email attachment require this field to be activated.|
-|Verbose Logging         |Yes        |Indicates whether detailed logging from background services are enabled.  This functionality requires that Plug-In Trace Logs be enabled for the Organisation.|
-|Entities Populated      |No         |Indicates whether Entities metadata definitions have been populated.  The value of this property is defaulted to Yes when first created and cannot be modified after the configuration item has been created.  However Entities Metadata definitions can be updated through the activation of [Entity Metadata Population workflow](#activate-entity-population-workflow).  <br/><br/>**NOTE:**   Entities metadata are required to configure metadata synchronisation settings. |  
+|Name                    |        |Name of the Sharepoint Configuration item |
+|Sharepoint Username     |        |The username of service or higher privileged account to access Sharepoint Online                         |
+|Sharepoint Password     |        |The password associated with the provided Sharepoint Username.  <br/><br/>**NOTE:**  Once the password has been provided the field will be emptied.|
+|Password Recorded       |         |Indicates whether the Sharepoint Password has been provided.|
+|Activate Background Job |No        |Indicates whether Services has been activated to enable background synchronisation. <br/><br/>**NOTE:**  Once this is activated it can not be deactivated.  Background services such as synchronisation of Entity metadata, notes and email attachment require this field to be activated.|
+|Verbose Logging         |No        |Indicates whether detailed logging from background services are enabled.  This functionality requires that Plug-In Trace Logs be enabled for the Organisation.|
+|Entities Populated      |No         |Indicates whether Entities metadata definitions have been populated.  The value of this property is defaulted to No, however upon creation of the record and all entity metadata definitions are fully populate, the property will automatically change to Yes.  Entities Metadata definitions can also be updated through the manual activation of [Entity Metadata Population workflow](#activate-entity-population-workflow).  <br/><br/>**NOTE:**   Entities metadata are required to configure metadata synchronisation settings. |  
 
 
 **NOTE:**  
 +  The Sharepoint account will need access rights to create, edit and modify Sharepoint Document library and list items
 
 ## Activate Entity Population Workflow
-Entity metadata is a critical component in the configuration of synchronisation of entity metadata information with Sharepoint.  Entity metadata are generally populated upon the creation of the Sharepoint Configuration item.  However it is possible to refresh entity metadata in cases where new entities are being created or modified.
+Entity metadata is a critical component in the configuration of synchronisation of entity metadata information with Sharepoint.  Entity metadata are automatically populated upon the creation of the Sharepoint Configuration item.  However it is possible to refresh entity metadata in cases where new entities are being created or modified.
 
 To activate Entity metadata population manually:
 1.  Open the Sharepoint Configuration item
