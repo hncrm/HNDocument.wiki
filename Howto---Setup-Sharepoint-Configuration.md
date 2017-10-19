@@ -19,6 +19,8 @@ The following table describes the properties associated with the Sharepoint Conf
 |Password Recorded       |No         |Indicates whether the Sharepoint Password has been provided.|
 |Activate Background Job |Yes        |Indicates whether Services has been activated to enable background synchronisation. *NOTE:*  Once this is activated it can not be deactivated.  Background services such as synchronisation of Entity metadata, notes and email attachment require this field to be activated.|
 |Verbose Logging         |Yes        |Indicates whether detailed logging from background services are enabled.  This functionality requires that Plug-In Trace Logs be enabled for the Organisation.|
+|Entities Populated      |No         |Indicates whether Entities metadata definitions have been populated.  *NOTE:*  
+Entities Metadata are required to configure metadata synchronisation settings|  
 
 
 
