@@ -3,7 +3,7 @@
 In this article you'll find out about
 
 - [Managing Sharepoint Configuration](#managing-sharepoint-configuration)
-- [Activate workflow to populate Entity Metadata definitions](#Activate-Entity-Population-Workflow)
+- [Activate workflow to populate Entity Metadata definitions](#activate-entity-population-workflow)
 - [Activate services for enabling background synchronisation](#activate-background-services)
 
 
@@ -20,7 +20,7 @@ The following table describes the properties associated with the Sharepoint Conf
 |Password Recorded       |No         |Indicates whether the Sharepoint Password has been provided.|
 |Activate Background Job |Yes        |Indicates whether Services has been activated to enable background synchronisation. <br/><br/>**NOTE:**  Once this is activated it can not be deactivated.  Background services such as synchronisation of Entity metadata, notes and email attachment require this field to be activated.|
 |Verbose Logging         |Yes        |Indicates whether detailed logging from background services are enabled.  This functionality requires that Plug-In Trace Logs be enabled for the Organisation.|
-|Entities Populated      |No         |Indicates whether Entities metadata definitions have been populated.  The value of this property is defaulted to Yes when first created and cannot be modified after the configuration item has been created.  However Entities Metadata definitions can be updated through the activation of [Entity Metadata Population workflow](#Activate-Entity-Population-Workflow).  <br/><br/>**NOTE:**   Entities metadata are required to configure metadata synchronisation settings. |  
+|Entities Populated      |No         |Indicates whether Entities metadata definitions have been populated.  The value of this property is defaulted to Yes when first created and cannot be modified after the configuration item has been created.  However Entities Metadata definitions can be updated through the activation of [Entity Metadata Population workflow](#activate-entity-population-workflow).  <br/><br/>**NOTE:**   Entities metadata are required to configure metadata synchronisation settings. |  
 
 
 **NOTE:**  
