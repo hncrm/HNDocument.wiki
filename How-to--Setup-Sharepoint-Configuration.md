@@ -4,7 +4,7 @@ In this article you'll find out about
 
 - [Managing Sharepoint Configuration](#managing-sharepoint-configuration)
 - [Activate workflow to populate Entity Metadata definitions](#activate-entity-population-workflow)
-- [Activate services for enabling background synchronisation](#activate-background-services)
+- [Activate services for enabling background synchronisation](#activate-services-for-enabling-background-synchronisation)
 
 
 ## Managing Sharepoint Configuration
