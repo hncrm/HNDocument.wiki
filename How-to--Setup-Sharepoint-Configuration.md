@@ -10,11 +10,11 @@ In this article you'll find out about
 ## Managing Sharepoint Configuration
 Sharepoint Configuration is the primary configuration entry point for the Document Management solution system.  It allows the system administrator to globally configure Sharepoint connectivity settings to the associated Sharepoint Online used by the Organisation.  Each Dynamics 365 Organisation can only have a single Sharepoint Configuration configured.  
 
-###Prerequisites
+### Prerequisites
 The following prerequisites are required to have in place before configuring Sharepoint Configuration
 1.  [Set up Dynamics 365 (online) to use SharePoint Online](https://technet.microsoft.com/en-us/library/jj863709.aspx)
 
-###To create a new Sharepoint Configuration record:
+### To create a new Sharepoint Configuration record:
 1.  Open Sharepoint Configuration page from the default Sitemap -> Setting --> Documents Management -> Sharepoint Config
 1.  Select New to create a new configuration record
 1.  Enter the appropriate values in the editable properties 
