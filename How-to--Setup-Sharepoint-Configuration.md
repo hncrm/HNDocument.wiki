@@ -10,13 +10,17 @@ In this article you'll find out about
 ## Managing Sharepoint Configuration
 Sharepoint Configuration is the primary configuration entry point for the Document Management solution system.  It allows the system administrator to globally configure Sharepoint connectivity settings to the associated Sharepoint Online used by the Organisation.  Each Dynamics 365 Organisation can only have a single Sharepoint Configuration configured.  
 
+###Prerequisites
+The following prerequisites are required to have in place before configuring Sharepoint Configuration
+1.  [Set up Dynamics 365 (online) to use SharePoint Online](https://technet.microsoft.com/en-us/library/jj863709.aspx)
+
 ###To create a new Sharepoint Configuration record:
 1.  Open Sharepoint Configuration page from the default Sitemap -> Setting --> Documents Management -> Sharepoint Config
 1.  Select New to create a new configuration record
 1.  Enter the appropriate values in the editable properties 
 1.  Click on Save to create the record.
 
-###Prerequisites
+
 
 
 The following table describes the properties associated with the Sharepoint Configuration page.    
@@ -40,9 +44,9 @@ Entity metadata is a critical component in the configuration of synchronisation 
 
 To activate Entity metadata population manually:
 1.  Open the Sharepoint Configuration item
-2.  Click on the Run Workflow icon in the Ribbon
-3.  Select the process named "HN - Populate Entity Metadata" workflow
-4.  Click on Add then OK to confirm the execution of the selected workflow.
+1.  Click on the Run Workflow icon in the Ribbon
+1.  Select the process named "HN - Populate Entity Metadata" workflow
+1.  Click on Add then OK to confirm the execution of the selected workflow.
 
 The workflow will initiate a background process.  Entities metadata and associated attributes will be populated after a couple of minutes depending on the load of your Dynamics 365 system.
 
@@ -51,6 +55,6 @@ The Document Management solution provides the ability perform synchronisation of
 
 To activate services for background jobs
 1.  Open the Sharepoint configuration item
-2.  Set the Activate Background Job property to "Yes" and update the record.
+1.  Set the Activate Background Job property to "Yes" and update the record.
 
 **NOTE:**  Once the activation is set, it can not be deactivated. 
